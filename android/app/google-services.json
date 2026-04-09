@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39817788362",
+    "project_id": "colorcrush1",
+    "storage_bucket": "colorcrush1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39817788362:android:95092ec58418ca4c036d33",
+        "android_client_info": {
+          "package_name": "com.example.game_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo7-09iw-6gDNNHP4wXwz3pMPO3B4rOqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
